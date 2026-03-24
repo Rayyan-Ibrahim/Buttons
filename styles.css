@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+/* AFFORDANCE */
+#actionBtn {
+    padding: 10px 20px;
+    border: 3px solid #007bff;
+    background: white;
+    cursor: pointer;
+}
+
+/* MAPPING */
+#status {
+    margin-top: 10px;
+    border: 3px solid #28a745;
+    padding: 10px;
+    min-height: 20px;
+}
+
+/* FEEDBACK */
+.click-feedback {
+    background-color: #ffc107;
+    transform: scale(0.95);
+}
+
+/* CONSTRAINT */
+.constrained {
+    border-color: #dc3545 !important;
+}
+
+/* SIGNIFIER */
+.disabled-signifier {
+    background-color: #6f42c1;
+    color: white;
+    opacity: 0.7;
+}
+
+
+
